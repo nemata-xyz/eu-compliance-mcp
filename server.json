@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nemata-xyz/eu-compliance",
+  "title": "EU Compliance MCP Server",
+  "description": "EU VAT (VIES), e-invoice (EN 16931, XRechnung), EUDR, battery passport and BOE/EU OJ checks",
+  "version": "0.1.0",
+  "websiteUrl": "https://apify.com/nemata/eu-compliance-mcp",
+  "repository": {
+    "url": "https://github.com/nemata-xyz/eu-compliance-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nemata--eu-compliance-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token, sent as a bearer token",
+          "value": "Bearer {APIFY_TOKEN}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "APIFY_TOKEN": {
+              "description": "Apify API token (Apify Console > Settings > API and integrations)",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
